@@ -22,7 +22,16 @@
 
 ## Technologies
 
-Nous travaillons notamment avec **Next.js**, **React**, **TypeScript**, **Node.js**, **Nuxt**, **Python**, **Laravel**, **Supabase**, **PostgreSQL** et **Docker**.
+Notre stack s'adapte aux contraintes de chaque projet :
+
+- **Web et interfaces :** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vue.js, Nuxt, Tailwind CSS, Radix UI, GSAP, Framer Motion et Three.js
+- **Back-end et API :** Node.js, NestJS, Express, AdonisJS, PHP, Laravel, Python, FastAPI, Flask, API REST et WebSockets
+- **Mobile :** React Native et Expo
+- **Données et services :** PostgreSQL, MySQL, Prisma, Supabase, Redis, BullMQ et stockage S3
+- **Qualité et tests :** Vitest, Jest, Testing Library, Playwright, ESLint et Prettier
+- **Infrastructure :** Docker, Docker Compose, GitHub Actions, pnpm et Turborepo
+- **Paiement et intégrations :** Stripe, services tiers, automatisations métier et connecteurs sur mesure
+- **Intelligence artificielle :** API OpenAI, modèles locaux avec Ollama et intégration d'assistants spécialisés
 
 ## Parlons de votre projet
 
